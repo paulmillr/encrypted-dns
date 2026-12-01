@@ -1,0 +1,221 @@
+{
+    "names": {
+        "en": "HostuxDNS"
+    },
+    "notes": {
+        "en": "Free, non-commercial resolver operated by Hostux in Luxembourg. DNSSEC, no ECS, no query logs on disk",
+        "zh-CN": "由 Hostux 在卢森堡运营的免费非商业解析器。支持 DNSSEC，不发送 ECS，查询记录不写入磁盘",
+        "zh-TW": "由 Hostux 在盧森堡營運的免費非商業解析器。支援 DNSSEC，不傳送 ECS，查詢紀錄不寫入磁碟",
+        "es": "Resolutor gratuito y sin ánimo de lucro gestionado por Hostux en Luxemburgo. DNSSEC, sin ECS, sin registros de consultas en disco",
+        "de": "Kostenloser, nicht kommerzieller Resolver von Hostux in Luxemburg. DNSSEC, kein ECS, keine Anfrageprotokolle auf der Festplatte",
+        "fr": "Résolveur gratuit et non commercial exploité par Hostux au Luxembourg. DNSSEC, sans ECS, aucune requête enregistrée sur disque",
+        "tr": "Hostux tarafından Lüksemburg’da işletilen ücretsiz ve ticari olmayan çözümleyici. DNSSEC, ECS yok, sorgular diske kaydedilmez",
+        "ru": "Бесплатный некоммерческий резолвер Hostux в Люксембурге. DNSSEC, без ECS, запросы не записываются на диск",
+        "uk": "Безплатний некомерційний резолвер Hostux у Люксембурзі. DNSSEC, без ECS, запити не записуються на диск",
+        "ja": "Hostux がルクセンブルクで運営する無料・非営利のリゾルバー。DNSSEC 対応、ECS なし、クエリをディスクに記録しません",
+        "ar": "محلّل مجاني وغير تجاري تديره Hostux في لوكسمبورغ. يدعم DNSSEC، بلا ECS، ولا تُسجَّل الاستعلامات على القرص",
+        "id": "Resolver gratis dan nonkomersial yang dioperasikan Hostux di Luksemburg. DNSSEC, tanpa ECS, kueri tidak dicatat ke disk",
+        "pt": "Resolvedor gratuito e sem fins comerciais operado pela Hostux em Luxemburgo. DNSSEC, sem ECS, sem registros de consultas em disco"
+    },
+    "operator": "Hostux",
+    "website": "https://dns.hostux.net/en/profiles.html",
+    "region": "LU",
+    "censorship": false,
+    "variants": {
+        "default": {
+            "names": {
+                "en": "Standard",
+                "zh-CN": "标准",
+                "zh-TW": "標準",
+                "es": "Estándar",
+                "de": "Standard",
+                "fr": "Standard",
+                "tr": "Standart",
+                "ru": "Стандартный",
+                "uk": "Стандартний",
+                "ja": "スタンダード",
+                "ar": "قياسي",
+                "id": "Standar",
+                "pt": "Padrão"
+            },
+            "notes": {
+                "en": "Non-filtering",
+                "zh-CN": "无过滤",
+                "zh-TW": "無過濾",
+                "es": "Sin filtrado",
+                "de": "Ohne Filterung",
+                "fr": "Sans filtrage",
+                "tr": "Filtresiz",
+                "ru": "Без фильтрации",
+                "uk": "Без фільтрування",
+                "ja": "フィルタリングなし",
+                "ar": "بلا تصفية",
+                "id": "Tanpa filter",
+                "pt": "Sem filtro"
+            },
+            "censorship": false,
+            "ServerAddresses": [
+                "2001:4b98:dc2:41:216:3eff:fe16:1080",
+                "2001:4b98:dc2:41:216:3eff:fece:3e55",
+                "46.226.108.173",
+                "46.226.109.82"
+            ],
+            "https": {
+                "ServerURLOrName": "https://dns.hostux.net/dns-query"
+            },
+            "tls": {
+                "ServerURLOrName": "dns.hostux.net"
+            }
+        },
+        "ads": {
+            "names": {
+                "en": "Balanced",
+                "zh-CN": "均衡",
+                "zh-TW": "均衡",
+                "es": "Equilibrado",
+                "de": "Ausgewogen",
+                "fr": "Équilibré",
+                "tr": "Dengeli",
+                "ru": "Сбалансированный",
+                "uk": "Збалансований",
+                "ja": "バランス",
+                "ar": "متوازن",
+                "id": "Seimbang",
+                "pt": "Equilibrado"
+            },
+            "notes": {
+                "en": "Blocks ads & tracking",
+                "zh-CN": "拦截广告和跟踪器",
+                "zh-TW": "封鎖廣告和追蹤器",
+                "es": "Bloquea anuncios y rastreadores",
+                "de": "Blockiert Werbung und Tracking",
+                "fr": "Bloque les publicités et les traqueurs",
+                "tr": "Reklamları ve izleyicileri engeller",
+                "ru": "Блокирует рекламу и трекеры",
+                "uk": "Блокує рекламу й трекери",
+                "ja": "広告とトラッキングをブロック",
+                "ar": "يحجب الإعلانات والتتبّع",
+                "id": "Memblokir iklan dan pelacak",
+                "pt": "Bloqueia anúncios e rastreadores"
+            },
+            "censorship": true,
+            "filters": [
+                "ads",
+                "tracking"
+            ],
+            "ServerAddresses": [
+                "2001:4b98:dc2:41:216:3eff:fe16:1080",
+                "2001:4b98:dc2:41:216:3eff:fece:3e55",
+                "46.226.108.173",
+                "46.226.109.82"
+            ],
+            "https": {
+                "ServerURLOrName": "https://dns.hostux.net/ads"
+            },
+            "tls": {
+                "ServerURLOrName": "ads.dns.hostux.net"
+            }
+        },
+        "family": {
+            "names": {
+                "en": "Family",
+                "zh-CN": "家庭",
+                "zh-TW": "家庭",
+                "es": "Familiar",
+                "de": "Familie",
+                "fr": "Famille",
+                "tr": "Aile",
+                "ru": "Семейный",
+                "uk": "Сімейний",
+                "ja": "ファミリー",
+                "ar": "عائلي",
+                "id": "Keluarga",
+                "pt": "Família"
+            },
+            "notes": {
+                "en": "Blocks `Balanced` + adult content & gambling",
+                "zh-CN": "沿用均衡版的过滤规则，并拦截成人内容和赌博网站",
+                "zh-TW": "沿用均衡版的過濾規則，並封鎖成人內容和賭博網站",
+                "es": "Aplica los filtros del perfil equilibrado y también bloquea contenido para adultos y apuestas",
+                "de": "Blockiert zusätzlich zum ausgewogenen Profil Inhalte für Erwachsene und Glücksspiel",
+                "fr": "Reprend les filtres du profil équilibré et bloque aussi le contenu pour adultes et les jeux d’argent",
+                "tr": "Dengeli profilin engellediklerine ek olarak yetişkinlere yönelik içerikleri ve kumarı engeller",
+                "ru": "Применяет фильтры сбалансированного профиля и дополнительно блокирует контент для взрослых и азартные игры",
+                "uk": "Застосовує фільтри збалансованого профілю й додатково блокує вміст для дорослих та азартні ігри",
+                "ja": "バランスのブロック対象に加え、成人向けコンテンツとギャンブルをブロック",
+                "ar": "يحجب ما يحجبه الملف المتوازن بالإضافة إلى محتوى البالغين والمقامرة",
+                "id": "Memblokir yang diblokir profil Seimbang, ditambah konten dewasa dan perjudian",
+                "pt": "Aplica os filtros do perfil equilibrado e também bloqueia conteúdo adulto e jogos de azar"
+            },
+            "censorship": true,
+            "filters": [
+                "adult",
+                "ads",
+                "tracking"
+            ],
+            "ServerAddresses": [
+                "2001:4b98:dc2:41:216:3eff:fe16:1080",
+                "2001:4b98:dc2:41:216:3eff:fece:3e55",
+                "46.226.108.173",
+                "46.226.109.82"
+            ],
+            "https": {
+                "ServerURLOrName": "https://dns.hostux.net/family"
+            },
+            "tls": {
+                "ServerURLOrName": "family.dns.hostux.net"
+            }
+        },
+        "strict": {
+            "names": {
+                "en": "Strict",
+                "zh-CN": "严格",
+                "zh-TW": "嚴格",
+                "es": "Estricto",
+                "de": "Streng",
+                "fr": "Strict",
+                "tr": "Katı",
+                "ru": "Строгий",
+                "uk": "Суворий",
+                "ja": "ストリクト",
+                "ar": "صارم",
+                "id": "Ketat",
+                "pt": "Rigoroso"
+            },
+            "notes": {
+                "en": "Blocks `Balanced` + extended tracking, phishing & malware",
+                "zh-CN": "沿用均衡版的过滤规则，并拦截更多跟踪器、钓鱼网站和恶意软件",
+                "zh-TW": "沿用均衡版的過濾規則，並封鎖更多追蹤器、釣魚網站和惡意軟體",
+                "es": "Aplica los filtros del perfil equilibrado y también bloquea más rastreadores, phishing y software malicioso",
+                "de": "Blockiert zusätzlich zum ausgewogenen Profil weiteres Tracking, Phishing und Schadsoftware",
+                "fr": "Reprend les filtres du profil équilibré et bloque aussi davantage de traqueurs, l’hameçonnage et les logiciels malveillants",
+                "tr": "Dengeli profilin engellediklerine ek olarak daha fazla izleyiciyi, kimlik avını ve kötü amaçlı yazılımları engeller",
+                "ru": "Применяет фильтры сбалансированного профиля и дополнительно блокирует больше трекеров, фишинг и вредоносное ПО",
+                "uk": "Застосовує фільтри збалансованого профілю й додатково блокує більше трекерів, фішинг і шкідливе ПЗ",
+                "ja": "バランスのブロック対象に加え、より多くのトラッキング、フィッシング、マルウェアをブロック",
+                "ar": "يحجب ما يحجبه الملف المتوازن بالإضافة إلى مزيد من التتبّع والتصيّد والبرمجيات الخبيثة",
+                "id": "Memblokir yang diblokir profil Seimbang, ditambah lebih banyak pelacak, phishing, dan malware",
+                "pt": "Aplica os filtros do perfil equilibrado e também bloqueia mais rastreadores, phishing e malware"
+            },
+            "censorship": true,
+            "filters": [
+                "malware",
+                "ads",
+                "tracking",
+                "phishing"
+            ],
+            "ServerAddresses": [
+                "2001:4b98:dc2:41:216:3eff:fe16:1080",
+                "2001:4b98:dc2:41:216:3eff:fece:3e55",
+                "46.226.108.173",
+                "46.226.109.82"
+            ],
+            "https": {
+                "ServerURLOrName": "https://dns.hostux.net/strict"
+            },
+            "tls": {
+                "ServerURLOrName": "strict.dns.hostux.net"
+            }
+        }
+    }
+}

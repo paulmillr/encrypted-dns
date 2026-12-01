@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>DNSSettings</key>
+			<dict>
+				<key>DNSProtocol</key>
+				<string>TLS</string>
+				<key>ServerAddresses</key>
+				<array>
+					<string>2001:4b98:dc2:41:216:3eff:fe16:1080</string>
+					<string>2001:4b98:dc2:41:216:3eff:fece:3e55</string>
+					<string>46.226.108.173</string>
+					<string>46.226.109.82</string>
+				</array>
+				<key>ServerName</key>
+				<string>family.dns.hostux.net</string>
+			</dict>
+			<key>PayloadDescription</key>
+			<string>Configures device to use HostuxDNS Family Encrypted DNS over TLS</string>
+			<key>PayloadDisplayName</key>
+			<string>HostuxDNS Family Encrypted DNS over TLS</string>
+			<key>PayloadIdentifier</key>
+			<string>com.apple.dnsSettings.managed.46651ef5-cdcf-577e-b7f5-6043479958be</string>
+			<key>PayloadType</key>
+			<string>com.apple.dnsSettings.managed</string>
+			<key>PayloadUUID</key>
+			<string>46651EF5-CDCF-577E-B7F5-6043479958BE</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>ProhibitDisablement</key>
+			<false/>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>Configures device to use HostuxDNS Family over TLS
+Free, non-commercial resolver operated by Hostux in Luxembourg. DNSSEC, no ECS, no query logs on disk. Blocks `Balanced` + adult content &amp; gambling.
+Server location: LU.
+Filtering: yes</string>
+	<key>PayloadDisplayName</key>
+	<string>HostuxDNS Family Encrypted DNS over TLS</string>
+	<key>PayloadIdentifier</key>
+	<string>com.paulmillr.apple-dns.hostuxdns-family-tls</string>
+	<key>PayloadRemovalDisallowed</key>
+	<false/>
+	<key>PayloadScope</key>
+	<string>System</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>5FC94C81-530D-54B9-A88A-48166724361A</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>

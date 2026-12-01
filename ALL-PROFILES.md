@@ -160,6 +160,23 @@
   - HTTPS `https://dns.google/dns-query` · [signed][google-default-https-signed] · [unsigned][google-default-https]
   - TLS `dns.google` · [signed][google-default-tls-signed] · [unsigned][google-default-tls]
 
+## HostuxDNS LU
+
+[dns.hostux.net][hostuxdns-ads]
+
+- `hostuxdns-default` · Standard
+  - HTTPS `https://dns.hostux.net/dns-query` · [unsigned][hostuxdns-default-https]
+  - TLS `dns.hostux.net` · [unsigned][hostuxdns-default-tls]
+- `hostuxdns-ads` · Balanced · *ads*, *tracking*
+  - HTTPS `https://dns.hostux.net/ads` · [unsigned][hostuxdns-ads-https]
+  - TLS `ads.dns.hostux.net` · [unsigned][hostuxdns-ads-tls]
+- `hostuxdns-family` · Family · *adult*, *ads*, *tracking*
+  - HTTPS `https://dns.hostux.net/family` · [unsigned][hostuxdns-family-https]
+  - TLS `family.dns.hostux.net` · [unsigned][hostuxdns-family-tls]
+- `hostuxdns-strict` · Strict · *malware*, *ads*, *tracking*, *phishing*
+  - HTTPS `https://dns.hostux.net/strict` · [unsigned][hostuxdns-strict-https]
+  - TLS `strict.dns.hostux.net` · [unsigned][hostuxdns-strict-tls]
+
 ## keweonDNS 🇩🇪
 
 [forum.xda-developers.com][keweondns-default]
@@ -330,6 +347,18 @@
 [google-default-https]: https://github.com/paulmillr/encrypted-dns/raw/master/profiles/google-default-https.mobileconfig
 [google-default-tls-signed]: https://github.com/paulmillr/encrypted-dns/raw/master/signed/google-default-tls.mobileconfig
 [google-default-tls]: https://github.com/paulmillr/encrypted-dns/raw/master/profiles/google-default-tls.mobileconfig
+[hostuxdns-ads]: https://dns.hostux.net/en/profiles.html
+[hostuxdns-ads-https]: https://github.com/paulmillr/encrypted-dns/raw/master/profiles/hostuxdns-ads-https.mobileconfig
+[hostuxdns-ads-tls]: https://github.com/paulmillr/encrypted-dns/raw/master/profiles/hostuxdns-ads-tls.mobileconfig
+[hostuxdns-family]: https://dns.hostux.net/en/profiles.html
+[hostuxdns-family-https]: https://github.com/paulmillr/encrypted-dns/raw/master/profiles/hostuxdns-family-https.mobileconfig
+[hostuxdns-family-tls]: https://github.com/paulmillr/encrypted-dns/raw/master/profiles/hostuxdns-family-tls.mobileconfig
+[hostuxdns-default]: https://dns.hostux.net/en/profiles.html
+[hostuxdns-default-https]: https://github.com/paulmillr/encrypted-dns/raw/master/profiles/hostuxdns-default-https.mobileconfig
+[hostuxdns-default-tls]: https://github.com/paulmillr/encrypted-dns/raw/master/profiles/hostuxdns-default-tls.mobileconfig
+[hostuxdns-strict]: https://dns.hostux.net/en/profiles.html
+[hostuxdns-strict-https]: https://github.com/paulmillr/encrypted-dns/raw/master/profiles/hostuxdns-strict-https.mobileconfig
+[hostuxdns-strict-tls]: https://github.com/paulmillr/encrypted-dns/raw/master/profiles/hostuxdns-strict-tls.mobileconfig
 [keweondns-default]: https://forum.xda-developers.com/t/keweondns-info-facts-and-what-is-keweon-actually.4576651/
 [keweondns-default-https-signed]: https://github.com/paulmillr/encrypted-dns/raw/master/signed/keweondns-default-https.mobileconfig
 [keweondns-default-https]: https://github.com/paulmillr/encrypted-dns/raw/master/profiles/keweondns-default-https.mobileconfig
